@@ -1,7 +1,7 @@
 name = "LinkFunctions"
 uuid = "fa965eab-f9a2-49de-8293-bc60088b3cbc"
 authors = ["Giovanni Tinervia"]
-version = "v0.1.0"
+version = "v0.1.1"
 
 [deps]
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
@@ -9,7 +9,7 @@ LogExpFunctions = "2ab3a3ac-af41-5b50-aa03-7779005ae688"
 
 [compat]
 Distributions = "0.25"
-LogExpFunctions = "0.3"
+LogExpFunctions = "0.3, 1"
 julia = "1.6"
 
 [extras]
